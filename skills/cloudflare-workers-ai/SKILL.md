@@ -1,6 +1,6 @@
 ---
 name: cloudflare-workers-ai
-description: "Build and deploy AI inference applications on Cloudflare Workers AI using wrangler, workers-ai-provider, LLMs, and embeddings."
+description: "Construye y despliega aplicaciones de inferencia de IA en Cloudflare Workers AI usando wrangler, workers-ai-provider, LLMs y embeddings."
 ---
 
 # Cloudflare Workers AI

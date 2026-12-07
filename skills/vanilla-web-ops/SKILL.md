@@ -1,9 +1,6 @@
 ---
 name: vanilla-web-ops
-description: >
-  Best practices for native PHP 8 backend controllers and Vanilla JS DOM manipulation.
-  Emphasizes no-framework architecture, strict input sanitization, PDO prepared statements,
-  secure session handling, fetch API, and responsive UI without bloat.
+description: "Buenas prácticas para controladores backend nativos en PHP 8 y manipulación del DOM con Vanilla JS. Enfatiza arquitectura sin frameworks, sanitización estricta de entradas, sentencias preparadas PDO, manejo seguro de sesiones, Fetch API e interfaz responsiva sin bloat."
 ---
 
 # Vanilla Web Operations (PHP 8 & Modern JS)

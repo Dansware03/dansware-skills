@@ -1,9 +1,6 @@
 ---
 name: sqlite-ops
-description: >
-  Best practices, performance tuning, and schema design for embedded SQLite (3.45–3.55+)
-  in Python (sqlite3) and general backend apps. Covers WAL mode, busy_timeout, STRICT tables,
-  indexing, atomic transactions, foreign key enforcement, and EXPLAIN QUERY PLAN optimization.
+description: "Buenas prácticas, ajuste de rendimiento y diseño de esquemas para SQLite embebido (3.45–3.55+) en Python (sqlite3) y aplicaciones backend. Cubre modo WAL, busy_timeout, tablas STRICT, indexación, transacciones atómicas, aplicación de claves foráneas y optimización con EXPLAIN QUERY PLAN."
 ---
 
 # SQLite Operations & Performance

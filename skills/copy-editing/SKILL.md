@@ -1,6 +1,6 @@
 ---
 name: copy-editing
-description: "Systematically improve existing marketing and conversion copy through focused editing passes while preserving the core message."
+description: "Mejora sistemáticamente textos existentes de marketing y conversión mediante pasadas de edición enfocadas, preservando el mensaje central."
 ---
 
 # Copy Editing

@@ -1,12 +1,6 @@
 ---
 name: android-play-store-release
-description: >
-  Complete checklist and implementation guide for publishing an Android/media
-  app to Google Play Store. Covers signing config, AAB build, targetSdk 36
-  compliance, permission declarations, foreground service requirements,
-  In-App Update, In-App Review, privacy policy, Play Console upload steps,
-  and TV/Wear OS supplement requirements. Use before any release build or
-  Play Console submission.
+description: "Checklist completo y guía de implementación para publicar una aplicación Android/media en Google Play Store. Cubre configuración de firma, compilación AAB, cumplimiento de targetSdk 36, declaración de permisos, requisitos de servicios en primer plano, In-App Update, In-App Review, política de privacidad, pasos de subida en Play Console y requisitos adicionales para TV/Wear OS. Usar antes de cualquier compilación de lanzamiento o envío a Play Console."
 ---
 
 # Skill: android-play-store-release

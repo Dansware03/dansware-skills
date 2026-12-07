@@ -1,10 +1,6 @@
 ---
 name: android-radio-architecture
-description: >
-  Guides the agent through the multi-module Gradle scaffold, Hilt wiring,
-  Version Catalogs, and Clean Architecture layer rules for an Android radio/audio
-  streaming app (Mobile, Android TV, Wear OS, Android Auto). Use before creating
-  any Gradle module, touching settings.gradle.kts, or wiring Hilt across module boundaries.
+description: "Guía para estructurar el scaffold Gradle multi-módulo, cableado de Hilt, Version Catalogs y reglas de capas de Clean Architecture para una aplicación Android de radio/streaming de audio (Mobile, Android TV, Wear OS, Android Auto). Usar antes de crear cualquier módulo Gradle, modificar settings.gradle.kts o conectar Hilt entre límites de módulos."
 ---
 
 # Skill: android-radio-architecture

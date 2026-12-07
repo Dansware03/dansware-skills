@@ -1,6 +1,6 @@
 ---
 name: python-performance-optimization
-description: Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance.
+description: "Perfila y optimiza código Python usando cProfile, profilers de memoria y buenas prácticas de rendimiento. Usar al depurar código Python lento, optimizar cuellos de botella o mejorar el rendimiento de aplicaciones."
 ---
 
 # Python Performance Optimization

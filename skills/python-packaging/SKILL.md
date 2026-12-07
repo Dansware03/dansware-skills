@@ -1,6 +1,6 @@
 ---
 name: python-packaging
-description: Create distributable Python packages with modern pyproject.toml (PEP 621, PEP 639, PEP 735), uv, hatchling/setuptools, and publishing to PyPI. Use when packaging Python libraries, creating CLI tools, or distributing Python code.
+description: "Crea paquetes Python distribuibles con pyproject.toml moderno (PEP 621, PEP 639, PEP 735), uv, hatchling/setuptools y publicación en PyPI. Usar al empaquetar librerías Python, crear herramientas CLI o distribuir código Python."
 ---
 
 # Python Packaging

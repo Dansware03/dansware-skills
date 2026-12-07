@@ -1,12 +1,6 @@
 ---
 name: android-radio-compose-ui
-description: >
-  Patterns and rules for building Jetpack Compose screens in an Android radio
-  or audio streaming app (:app-mobile, :app-tv, :app-wear). Covers state management
-  with StateFlow + collectAsStateWithLifecycle, Material Design 3 theming,
-  adaptive layouts with WindowSizeClass, Coil 3 image loading, typed
-  navigation, sleep timer UI, and accessibility. Use before building any Compose
-  screen or navigation graph for a streaming/media app.
+description: "Patrones y reglas para construir pantallas Jetpack Compose en una aplicación Android de radio o streaming de audio (:app-mobile, :app-tv, :app-wear). Cubre gestión de estado con StateFlow + collectAsStateWithLifecycle, tematización Material Design 3, diseños adaptativos con WindowSizeClass, carga de imágenes con Coil 3, navegación tipada, UI de temporizador de apagado (sleep timer) y accesibilidad. Usar antes de construir cualquier pantalla Compose o grafo de navegación para una app de streaming/media."
 ---
 
 # Skill: android-radio-compose-ui

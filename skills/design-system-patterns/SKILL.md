@@ -1,6 +1,6 @@
 ---
 name: design-system-patterns
-description: "Architect consistent, maintainable, and scalable UI design systems with design tokens, theming, and component libraries."
+description: "Diseña la arquitectura de sistemas de diseño UI consistentes, mantenibles y escalables con design tokens, tematización y librerías de componentes."
 ---
 
 # Design System Patterns

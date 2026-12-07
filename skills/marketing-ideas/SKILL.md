@@ -1,6 +1,6 @@
 ---
 name: marketing-ideas
-description: "Find proven SaaS marketing strategies and ideas tailored to a product, audience, stage, and resources."
+description: "Encuentra estrategias e ideas probadas de marketing SaaS adaptadas al producto, audiencia, etapa y recursos disponibles."
 ---
 
 # Marketing Ideas for SaaS

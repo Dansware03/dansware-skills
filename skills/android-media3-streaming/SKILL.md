@@ -1,11 +1,6 @@
 ---
 name: android-media3-streaming
-description: >
-  Step-by-step guide for implementing a live radio/audio streaming engine in :core:media
-  using AndroidX Media3 (MediaSessionService + ExoPlayer). Covers HLS/Shoutcast streaming,
-  ICY metadata parsing, AudioFocus management, foreground service declaration,
-  and MediaController wiring to Compose UI. Use before touching
-  ServicioReproductor.kt or any audio/media-related code.
+description: "Guía paso a paso para implementar un motor de streaming de radio/audio en vivo en :core:media usando AndroidX Media3 (MediaSessionService + ExoPlayer). Cubre streaming HLS/Shoutcast, análisis de metadatos ICY, gestión de AudioFocus, declaración de servicio en primer plano y conexión de MediaController con Compose UI. Usar antes de modificar ServicioReproductor.kt o cualquier código relacionado con audio/media."
 ---
 
 # Skill: android-media3-streaming

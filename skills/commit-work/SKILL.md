@@ -1,6 +1,6 @@
 ---
 name: commit-work
-description: "Make clean, logically scoped git commits that are easy to review and safe to ship, with clear commit messages describing what changed and why."
+description: "Crea commits de Git limpios, lógicamente acotados, fáciles de revisar y seguros para publicar, con mensajes claros que describan qué cambió y por qué."
 ---
 
 # Commit work

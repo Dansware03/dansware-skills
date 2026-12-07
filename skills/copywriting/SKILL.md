@@ -1,6 +1,6 @@
 ---
 name: copywriting
-description: "Write clear, compelling marketing and conversion copy that drives action."
+description: "Redacta textos de marketing y conversión claros y persuasivos que impulsen a la acción."
 ---
 
 # Copywriting

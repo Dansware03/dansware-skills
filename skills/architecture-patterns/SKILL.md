@@ -1,6 +1,6 @@
 ---
 name: architecture-patterns
-description: "Master backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design for maintainable, testable, and scalable systems."
+description: "Domina patrones de arquitectura backend como Clean Architecture, Arquitectura Hexagonal y Domain-Driven Design (DDD) para sistemas mantenibles, testeables y escalables."
 ---
 
 # Architecture Patterns

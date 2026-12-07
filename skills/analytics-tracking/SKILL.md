@@ -1,6 +1,6 @@
 ---
 name: analytics-tracking
-description: "Set up analytics implementation and measurement tracking that provides actionable insights for marketing and product decisions."
+description: "Configura la implementación de analítica y seguimiento de mediciones para obtener información accionable en decisiones de producto y marketing."
 ---
 
 # Analytics Tracking
